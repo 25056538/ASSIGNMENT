@@ -1,0 +1,95 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+
+package com.mycompany.main;
+
+/**
+ *
+ * @author Sebola Kagiso 25056538
+ */
+public class ReportData {
+ 
+// Keeps track of the number of objects/products created
+static int index=0;
+
+// Product information
+private String productCode; 
+private String productName; 
+private double warranty; 
+private int category; 
+private double price; 
+private int stockLevels; 
+private String supplier; 
+     
+// Constructor used to assign values when creating an object
+public ReportData(String productCode,String productName,double warranty,int category, 
+        double  price,int stockLevels,String supplier){ 
+    this.productCode=productCode; 
+    this.productName=productName; 
+    this.warranty=warranty; 
+    this.category=category; 
+    this.price=price; 
+    this.stockLevels=stockLevels; 
+    this.supplier=supplier;     
+} 
+     
+// Getters - used to retrieve product information
+public String getProductCode(){ 
+    return this.productCode; 
+}
+
+public String getProductName(){ 
+    return this.productName; 
+}
+
+public double getWarranty(){ 
+    return this.warranty; 
+}
+
+public int getCategory(){ 
+    return this.category; 
+}
+
+public double getPrice(){ 
+    return this.price; 
+}
+
+public int getstockLevels(){    
+    return this.stockLevels; 
+}
+
+public String getSupplier(){ 
+    return this.supplier; 
+}
+     
+// Setters - used to change product information
+public void setProductCode(String code){ 
+    this.productCode=code; 
+}
+
+public void setProductName(String prodName){ 
+    this.productName=prodName; 
+}
+
+public void setWarranty(int warranty){ 
+    this.warranty=warranty; 
+}
+
+public void setCategory(int cat){ 
+    this.category=cat; 
+}
+
+public void setPrice(double p){ 
+    this.price=p; 
+}
+
+public void setStockLevels(int stock){ 
+    this.stockLevels=stock; 
+}
+
+public void setSupplier(String supp){ 
+    this.supplier=supp; 
+}
+}
